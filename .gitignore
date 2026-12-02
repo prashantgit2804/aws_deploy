@@ -1,0 +1,16 @@
+# Secrets — never commit these
+.env
+*.pem
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Local data (SQLite file and uploaded files)
+*.db
+uploads/
+
+# Frontend
+node_modules/
+dist/
